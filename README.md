@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://64.media.tumblr.com/4cdbbb19e6e727617086cfb2d774710c/3f27a5a90f8d6913-8b/s2048x3072/ca4bf2bb1088fbac035ae41240d5a2196fc51c34.pnj" width="200">
+<img src="https://64.media.tumblr.com/2de1e43c1006f753a8fc0c116a5f4af1/e2af17fe7d0c2912-27/s2048x3072/c1bcfc5a59701df00dd6f74c651a750b71809437.pnj" width="200">
 </div>
 
 <div align="center">
